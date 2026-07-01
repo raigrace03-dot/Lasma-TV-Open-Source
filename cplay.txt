@@ -1,0 +1,298 @@
+(Do not clone this. forbidden to paste this on iptv-org unless author is raigrace03-dot)
+Mode: Fast Remux (API mode: copy)
+Anti Idle: ON
+Preset: Cignal-only channels use Fast Remux.
+Channels: 76
+PC protection: stop queue when running jobs reach 76 or severe speed below 0.5x exceeds 76.
+Server tuning: FFmpeg priority BelowNormal, reserved logical CPU(s) 1.
+
+[1/76] queue oneph (Fast Remux)
+Waiting for 1 queued start request(s)...
+[1/76] OK oneph (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/oneph/index.m3u8
+[2/76] queue buko (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): buko
+[2/76] OK buko (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/buko/index.m3u8
+[3/76] queue ptv4 (Fast Remux)
+Waiting for 1 queued start request(s)...
+[3/76] OK ptv4 (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/ptv4/index.m3u8
+[4/76] queue tv5 (Fast Remux)
+Waiting for 1 queued start request(s)...
+[4/76] OK tv5 (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/tv5/index.m3u8
+[5/76] queue rptv (Fast Remux)
+Waiting for 1 queued start request(s)...
+[5/76] OK rptv (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/rptv/index.m3u8
+[6/76] queue ibc13 (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): ibc13
+[6/76] OK ibc13 (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/ibc13/index.m3u8
+[7/76] queue truefm_tv (Fast Remux)
+Waiting for 1 queued start request(s)...
+[7/76] OK truefm_tv (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/truefm_tv/index.m3u8
+[8/76] queue a2z (Fast Remux)
+Waiting for 1 queued start request(s)...
+[8/76] OK a2z (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/a2z/index.m3u8
+[9/76] queue bilyonaryo (Fast Remux)
+Waiting for 1 queued start request(s)...
+[9/76] OK bilyonaryo (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/bilyonaryo/index.m3u8
+[10/76] queue tvn_movies_pinoy (Fast Remux)
+Waiting for 1 queued start request(s)...
+[10/76] OK tvn_movies_pinoy (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/tvn_movies_pinoy/index.m3u8
+[11/76] queue celestial_movie_pinoy (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): celestial_movie_pinoy
+[11/76] OK celestial_movie_pinoy (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/celestial_movie_pinoy/index.m3u8
+[12/76] queue tmc_final_hour (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): tmc_final_hour
+[12/76] OK tmc_final_hour (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/tmc_final_hour/index.m3u8
+[13/76] queue thrill (Fast Remux)
+Waiting for 1 queued start request(s)...
+[13/76] OK thrill (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/thrill/index.m3u8
+[14/76] queue hits_movies (Fast Remux)
+Waiting for 1 queued start request(s)...
+[14/76] OK hits_movies (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/hits_movies/index.m3u8
+[15/76] queue global_trekker (Fast Remux)
+Waiting for 1 queued start request(s)...
+[15/76] OK global_trekker (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/global_trekker/index.m3u8
+[16/76] queue travelchannel (Fast Remux)
+Waiting for 1 queued start request(s)...
+[16/76] OK travelchannel (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/travelchannel/index.m3u8
+[17/76] queue nickelodeon_sd (Fast Remux)
+Waiting for 1 queued start request(s)...
+[17/76] OK nickelodeon_sd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/nickelodeon_sd/index.m3u8
+[18/76] queue animax (Fast Remux)
+Waiting for 1 queued start request(s)...
+[18/76] OK animax (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/animax/index.m3u8
+[19/76] queue moonbug_kids (Fast Remux)
+Waiting for 1 queued start request(s)...
+[19/76] OK moonbug_kids (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/moonbug_kids/index.m3u8
+[20/76] queue dreamworks_tagalized (Fast Remux)
+Waiting for 1 queued start request(s)...
+[20/76] OK dreamworks_tagalized (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/dreamworks_tagalized/index.m3u8
+[21/76] queue rock_entertainment (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): rock_entertainment
+[21/76] OK rock_entertainment (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/rock_entertainment/index.m3u8
+[22/76] queue kapatid_channel (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): kapatid_channel
+[22/76] OK kapatid_channel (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/kapatid_channel/index.m3u8
+[23/76] queue axn (Fast Remux)
+Waiting for 1 queued start request(s)...
+[23/76] OK axn (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/axn/index.m3u8
+[24/76] queue cg_warnerhd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): cg_warnerhd
+[24/76] OK cg_warnerhd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/cg_warnerhd/index.m3u8
+[25/76] queue dr_nickjr (Fast Remux)
+Waiting for 1 queued start request(s)...
+[25/76] OK dr_nickjr (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/dr_nickjr/index.m3u8
+[26/76] queue dr_cctv4 (Fast Remux)
+Waiting for 1 queued start request(s)...
+[26/76] OK dr_cctv4 (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/dr_cctv4/index.m3u8
+[27/76] queue dr_tapsports (Fast Remux)
+Waiting for 1 queued start request(s)...
+[27/76] OK dr_tapsports (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/dr_tapsports/index.m3u8
+[28/76] queue hitsnow (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): hitsnow
+[28/76] OK hitsnow (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/hitsnow/index.m3u8
+[29/76] queue lifetime (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): lifetime
+[29/76] OK lifetime (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/lifetime/index.m3u8
+[30/76] queue rock_action (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): rock_action
+[30/76] OK rock_action (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/rock_action/index.m3u8
+[31/76] queue crime_investigation (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): crime_investigation
+[31/76] OK crime_investigation (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/crime_investigation/index.m3u8
+[32/76] queue lotus_macau (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): lotus_macau
+[32/76] OK lotus_macau (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/lotus_macau/index.m3u8
+[33/76] queue bloomberg_cignal (Fast Remux)
+Waiting for 1 queued start request(s)...
+[33/76] OK bloomberg_cignal (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/bloomberg_cignal/index.m3u8
+[34/76] queue cna (Fast Remux)
+Waiting for 1 queued start request(s)...
+[34/76] OK cna (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/cna/index.m3u8
+[35/76] queue aljazeera (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): aljazeera
+[35/76] OK aljazeera (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/aljazeera/index.m3u8
+[36/76] queue bbcworldnews (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): bbcworldnews
+[36/76] OK bbcworldnews (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/bbcworldnews/index.m3u8
+[37/76] queue discovery_cignal (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): discovery_cignal
+Still starting 1 channel(s): discovery_cignal
+[37/76] OK discovery_cignal (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/discovery_cignal/index.m3u8
+[38/76] queue animal_planet (Fast Remux)
+Waiting for 1 queued start request(s)...
+[38/76] OK animal_planet (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/animal_planet/index.m3u8
+[39/76] queue deped_channel (Fast Remux)
+Waiting for 1 queued start request(s)...
+[39/76] OK deped_channel (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/deped_channel/index.m3u8
+[40/76] queue knowledge_channel (Fast Remux)
+Waiting for 1 queued start request(s)...
+[40/76] OK knowledge_channel (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/knowledge_channel/index.m3u8
+[41/76] queue arirang (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): arirang
+[41/76] OK arirang (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/arirang/index.m3u8
+[42/76] queue nhk_japan (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): nhk_japan
+[42/76] OK nhk_japan (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/nhk_japan/index.m3u8
+[43/76] queue abcaustralia (Fast Remux)
+Waiting for 1 queued start request(s)...
+[43/76] OK abcaustralia (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/abcaustralia/index.m3u8
+[44/76] queue tv5monde (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): tv5monde
+[44/76] OK tv5monde (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/tv5monde/index.m3u8
+[45/76] queue france24 (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): france24
+[45/76] OK france24 (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/france24/index.m3u8
+[46/76] queue kbs_world (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): kbs_world
+[46/76] OK kbs_world (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/kbs_world/index.m3u8
+[47/76] queue tvmaria (Fast Remux)
+Waiting for 1 queued start request(s)...
+[47/76] OK tvmaria (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/tvmaria/index.m3u8
+[48/76] queue foodnetwork_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): foodnetwork_hd
+[48/76] OK foodnetwork_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/foodnetwork_hd/index.m3u8
+[49/76] queue hgtv_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): hgtv_hd
+[49/76] OK hgtv_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/hgtv_hd/index.m3u8
+[50/76] queue asianfoodnetwork (Fast Remux)
+Waiting for 1 queued start request(s)...
+[50/76] OK asianfoodnetwork (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/asianfoodnetwork/index.m3u8
+[51/76] queue fashiontv_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+[51/76] OK fashiontv_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/fashiontv_hd/index.m3u8
+[52/76] queue hbo_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): hbo_hd
+[52/76] OK hbo_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/hbo_hd/index.m3u8
+[53/76] queue hbo_family (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): hbo_family
+[53/76] OK hbo_family (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/hbo_family/index.m3u8
+[54/76] queue cinemax (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): cinemax
+[54/76] OK cinemax (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/cinemax/index.m3u8
+[55/76] queue hbo_signature (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): hbo_signature
+[55/76] OK hbo_signature (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/hbo_signature/index.m3u8
+[56/76] queue hbo_hits (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): hbo_hits
+Still starting 1 channel(s): hbo_hits
+[56/76] OK hbo_hits (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/hbo_hits/index.m3u8
+[57/76] queue tapmovies_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+[57/76] OK tapmovies_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/tapmovies_hd/index.m3u8
+[58/76] queue cartoon_network (Fast Remux)
+Waiting for 1 queued start request(s)...
+[58/76] OK cartoon_network (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/cartoon_network/index.m3u8
+[59/76] queue dreamworks_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): dreamworks_hd
+[59/76] OK dreamworks_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/dreamworks_hd/index.m3u8
+[60/76] queue kix_ph (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): kix_ph
+Still starting 1 channel(s): kix_ph
+[60/76] OK kix_ph (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/kix_ph/index.m3u8
+[61/76] queue hits_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): hits_hd
+Still starting 1 channel(s): hits_hd
+[61/76] OK hits_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/hits_hd/index.m3u8
+[62/76] queue tvn_premium_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): tvn_premium_hd
+[62/76] OK tvn_premium_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/tvn_premium_hd/index.m3u8
+[63/76] queue history_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): history_hd
+[63/76] OK history_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/history_hd/index.m3u8
+[64/76] queue bbcearth_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): bbcearth_hd
+Still starting 1 channel(s): bbcearth_hd
+[64/76] OK bbcearth_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/bbcearth_hd/index.m3u8
+[65/76] queue one_news_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): one_news_hd
+Still starting 1 channel(s): one_news_hd
+[65/76] OK one_news_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/one_news_hd/index.m3u8
+[66/76] queue cnn_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): cnn_hd
+[66/76] OK cnn_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/cnn_hd/index.m3u8
+[67/76] queue onesports (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): onesports
+Still starting 1 channel(s): onesports
+[67/76] OK onesports (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/onesports/index.m3u8
+[68/76] queue pba_rush (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): pba_rush
+Still starting 1 channel(s): pba_rush
+[68/76] OK pba_rush (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/pba_rush/index.m3u8
+[69/76] queue onesports_plus_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): onesports_plus_hd
+Still starting 1 channel(s): onesports_plus_hd
+[69/76] OK onesports_plus_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/onesports_plus_hd/index.m3u8
+[70/76] queue nba_tv (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): nba_tv
+Still starting 1 channel(s): nba_tv
+[70/76] OK nba_tv (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/nba_tv/index.m3u8
+[71/76] queue uaap (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): uaap
+Still starting 1 channel(s): uaap
+[71/76] OK uaap (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/uaap/index.m3u8
+[72/76] queue premier_sports_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): premier_sports_hd
+Still starting 1 channel(s): premier_sports_hd
+Still starting 1 channel(s): premier_sports_hd
+Still starting 1 channel(s): premier_sports_hd
+[72/76] OK premier_sports_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/premier_sports_hd/index.m3u8
+[73/76] queue premier_sports_2_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): premier_sports_2_hd
+[73/76] OK premier_sports_2_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/premier_sports_2_hd/index.m3u8
+[74/76] queue spotv_hd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): spotv_hd
+[74/76] OK spotv_hd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/spotv_hd/index.m3u8
+[75/76] queue spotv_hd_2 (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): spotv_hd_2
+[75/76] OK spotv_hd_2 (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/spotv_hd_2/index.m3u8
+[76/76] queue bbc_lstylehd (Fast Remux)
+Waiting for 1 queued start request(s)...
+Still starting 1 channel(s): bbc_lstylehd
+Still starting 1 channel(s): bbc_lstylehd
+Still starting 1 channel(s): bbc_lstylehd
+Still starting 1 channel(s): bbc_lstylehd
+[76/76] OK bbc_lstylehd (copy) -> https://phcornerultralast.qzz.io/hls/laslo-serverless/bbc_lstylehd/index.m3u8
